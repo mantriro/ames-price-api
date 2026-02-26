@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# VSCode
+.vscode/
+
+# Model (optional - if large)
+# ames_price_model.joblib
